@@ -1,0 +1,158 @@
+C:\Users\Sathmi Rayanika\Desktop\New folder\obj\Debug\net8.0\New folder.csproj.AssemblyReference.cache
+C:\Users\Sathmi Rayanika\Desktop\New folder\obj\Debug\net8.0\New folder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sathmi Rayanika\Desktop\New folder\obj\Debug\net8.0\New folder.AssemblyInfoInputs.cache
+C:\Users\Sathmi Rayanika\Desktop\New folder\obj\Debug\net8.0\New folder.AssemblyInfo.cs
+C:\Users\Sathmi Rayanika\Desktop\New folder\obj\Debug\net8.0\New folder.csproj.CoreCompileInputs.cache
+C:\Users\Sathmi Rayanika\Desktop\New folder\obj\Debug\net8.0\New folder.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\appsettings.json
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\New folder.exe
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\New folder.deps.json
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\New folder.runtimeconfig.json
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\New folder.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\New folder.pdb
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\CoreWCF.Http.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\CoreWCF.Primitives.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\Microsoft.Bcl.HashCode.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\Microsoft.Extensions.Logging.Console.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\Microsoft.Extensions.Logging.Debug.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\Microsoft.Extensions.ObjectPool.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\Microsoft.Extensions.WebEncoders.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.WsFederation.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.Saml.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\Microsoft.IdentityModel.Xml.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\System.DirectoryServices.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\System.Formats.Asn1.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\System.Net.WebSockets.WebSocketProtocol.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\System.Security.Cryptography.Xml.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\System.Web.Services.Description.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\cs\System.Web.Services.Description.resources.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\de\System.Web.Services.Description.resources.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\es\System.Web.Services.Description.resources.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\fr\System.Web.Services.Description.resources.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\it\System.Web.Services.Description.resources.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\ja\System.Web.Services.Description.resources.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\ko\System.Web.Services.Description.resources.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\pl\System.Web.Services.Description.resources.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\pt-BR\System.Web.Services.Description.resources.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\ru\System.Web.Services.Description.resources.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\tr\System.Web.Services.Description.resources.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\zh-Hans\System.Web.Services.Description.resources.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\zh-Hant\System.Web.Services.Description.resources.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.DirectoryServices.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\runtimes\linux\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\runtimes\osx\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Sathmi Rayanika\Desktop\New folder\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Sathmi Rayanika\Desktop\New folder\obj\Debug\net8.0\staticwebassets\msbuild.New folder.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Sathmi Rayanika\Desktop\New folder\obj\Debug\net8.0\staticwebassets\msbuild.build.New folder.props
+C:\Users\Sathmi Rayanika\Desktop\New folder\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.New folder.props
+C:\Users\Sathmi Rayanika\Desktop\New folder\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.New folder.props
+C:\Users\Sathmi Rayanika\Desktop\New folder\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Sathmi Rayanika\Desktop\New folder\obj\Debug\net8.0\scopedcss\bundle\New folder.styles.css
+C:\Users\Sathmi Rayanika\Desktop\New folder\obj\Debug\net8.0\New folder.csproj.CopyComplete
+C:\Users\Sathmi Rayanika\Desktop\New folder\obj\Debug\net8.0\New folder.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\obj\Debug\net8.0\refint\New folder.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\obj\Debug\net8.0\New folder.pdb
+C:\Users\Sathmi Rayanika\Desktop\New folder\obj\Debug\net8.0\New folder.genruntimeconfig.cache
+C:\Users\Sathmi Rayanika\Desktop\New folder\obj\Debug\net8.0\ref\New folder.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\appsettings.json
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\New folder.exe
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\New folder.deps.json
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\New folder.runtimeconfig.json
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\New folder.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\New folder.pdb
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\CoreWCF.Http.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\CoreWCF.Primitives.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\Microsoft.Bcl.HashCode.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\Microsoft.Extensions.Logging.Console.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\Microsoft.Extensions.Logging.Debug.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\Microsoft.Extensions.ObjectPool.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\Microsoft.Extensions.WebEncoders.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.WsFederation.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.Saml.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\Microsoft.IdentityModel.Xml.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\System.DirectoryServices.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\System.Formats.Asn1.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\System.Net.WebSockets.WebSocketProtocol.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\System.Security.Cryptography.Xml.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\System.Web.Services.Description.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\cs\System.Web.Services.Description.resources.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\de\System.Web.Services.Description.resources.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\es\System.Web.Services.Description.resources.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\fr\System.Web.Services.Description.resources.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\it\System.Web.Services.Description.resources.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\ja\System.Web.Services.Description.resources.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\ko\System.Web.Services.Description.resources.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\pl\System.Web.Services.Description.resources.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\pt-BR\System.Web.Services.Description.resources.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\ru\System.Web.Services.Description.resources.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\tr\System.Web.Services.Description.resources.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\zh-Hans\System.Web.Services.Description.resources.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\zh-Hant\System.Web.Services.Description.resources.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.DirectoryServices.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\runtimes\linux\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\runtimes\osx\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\obj\Debug\net8.0\New folder.csproj.AssemblyReference.cache
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\obj\Debug\net8.0\New folder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\obj\Debug\net8.0\New folder.AssemblyInfoInputs.cache
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\obj\Debug\net8.0\New folder.AssemblyInfo.cs
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\obj\Debug\net8.0\New folder.csproj.CoreCompileInputs.cache
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\obj\Debug\net8.0\New folder.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\obj\Debug\net8.0\staticwebassets\msbuild.New folder.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\obj\Debug\net8.0\staticwebassets\msbuild.build.New folder.props
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.New folder.props
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.New folder.props
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\obj\Debug\net8.0\scopedcss\bundle\New folder.styles.css
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\obj\Debug\net8.0\New folder.csproj.CopyComplete
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\obj\Debug\net8.0\New folder.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\obj\Debug\net8.0\refint\New folder.dll
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\obj\Debug\net8.0\New folder.pdb
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\obj\Debug\net8.0\New folder.genruntimeconfig.cache
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcf\obj\Debug\net8.0\ref\New folder.dll

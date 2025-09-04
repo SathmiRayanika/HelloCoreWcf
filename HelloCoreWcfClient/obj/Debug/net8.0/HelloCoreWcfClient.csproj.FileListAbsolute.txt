@@ -1,0 +1,4 @@
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcfClient\obj\Debug\net8.0\HelloCoreWcfClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcfClient\obj\Debug\net8.0\HelloCoreWcfClient.AssemblyInfoInputs.cache
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcfClient\obj\Debug\net8.0\HelloCoreWcfClient.AssemblyInfo.cs
+C:\Users\Sathmi Rayanika\Desktop\New folder\HelloCoreWcfClient\obj\Debug\net8.0\HelloCoreWcfClient.csproj.CoreCompileInputs.cache
